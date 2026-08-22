@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "n_frames": 1192,
+    "jpeg_quality": 90,
+    "changepoint_penalty": 5.0
+  },
+  "changepoints": [
+    {
+      "frame_index": 9,
+      "effect_size": 1.391622843052549,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 109,
+      "effect_size": 2.1227476993605845,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 329,
+      "effect_size": -3.802849112661389,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 394,
+      "effect_size": 1.489733115221583,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 509,
+      "effect_size": -1.414607955259159,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 554,
+      "effect_size": 1.7728530417638988,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 639,
+      "effect_size": -3.4882039145631585,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 684,
+      "effect_size": 0.8418083924993148,
+      "classification": "low confidence"
+    },
+    {
+      "frame_index": 729,
+      "effect_size": 2.0196062103214407,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 834,
+      "effect_size": -2.785677116960028,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 964,
+      "effect_size": 1.2288604962290153,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 1059,
+      "effect_size": 1.1198664623448789,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 1124,
+      "effect_size": 0.9605310455383521,
+      "classification": "low confidence"
+    },
+    {
+      "frame_index": 1159,
+      "effect_size": 1.7771004267830641,
+      "classification": "candidate tamper boundary"
+    }
+  ]
+}

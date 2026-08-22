@@ -1,0 +1,42 @@
+{
+  "metadata": {
+    "video_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo.mp4",
+    "frame_dir": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo",
+    "spn_reference_ratio": 0.2,
+    "spn_forensic_caveat": "Self-referential SPN uses the video's own leading frames as the reference; it cannot detect whole-video source spoofing."
+  },
+  "summary": {
+    "ela_changepoint_count": 3,
+    "spn_outlier_count": 1,
+    "conclusion": "review required"
+  },
+  "verdict": {
+    "source_consistent": false,
+    "spn_outlier_count": 1,
+    "spn_confidence": "high",
+    "ela_candidate_count": 3,
+    "ela_candidates_after_fusion": 3,
+    "ela_candidates": [
+      {
+        "frame_index": 44,
+        "effect_size": 2.740929594166089,
+        "classification": "candidate tamper boundary"
+      },
+      {
+        "frame_index": 224,
+        "effect_size": 2.355825362117016,
+        "classification": "candidate tamper boundary"
+      },
+      {
+        "frame_index": 244,
+        "effect_size": -1.343999885991317,
+        "classification": "candidate tamper boundary"
+      }
+    ],
+    "conclusion": "review required"
+  },
+  "ela_plot": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/ela/ela_temporal.png",
+  "ela_report": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/ela/ela_report.json",
+  "spn_plot": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/spn/spn_timeline.png",
+  "spn_report": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/spn/spn_report.json"
+}

@@ -1,0 +1,100 @@
+Issues & Resolutions
+
+1. Dependency resolution failed under uv add
+
+    Issue: uv add pyscenedetect failed with "pyscenedetect was not found" — the requested package name doesn't exist on PyPI.
+    Fix: Verified via pip index versions scenedetect that the real package is scenedetect. Re-ran uv add numpy Pillow ruptures scenedetect matplotlib → resolved 46 packages successfully.
+
+2. Wrong PySceneDetect import surface / stale API usage
+
+    Issue: My original code imported scenedetect.movie.Movie / scenedetect.video.Video and called ContentDetector.detect_video(...) — neither exists in scenedetect 0.7.1.
+    Fix: Probed the installed API with help()/dir() calls. Confirmed the correct flow is open_video() → SceneManager() → add_detector(ContentDetector(...)) → detect_scenes() → get_scene_list().
+
+3. Deprecated / chained get_frames() call
+
+    Issue: scene[0].get_frames()[0] triggered a DeprecationWarning and an LSP error (__getitem__ on int).
+    Fix: Replaced with the modern scene[0].frame_num property, which returns the frame index directly.
+
+4. LSP type errors on _natural_sort_key
+
+    Issue: Returned a list, but declared -> tuple; and passed it as sorted(..., key=...) over Path objects while it accepted str.
+    Fix: Switched the generator to a tuple(...) return; wrapped the sort call as key=lambda p: _natural_sort_key(str(p)).
+
+5. Unused import
+
+    Issue: from typing import Optional was dead code.
+    Fix: Removed it.
+
+6. Plot bug — every subplot plotted the same column
+
+    Issue: plot_temporal_ela used X[:, 0] inside the loop with enumerate, so all 4 subplots drew mean_err instead of their own feature.
+    Fix: Changed to ax.plot(X[:, i], ...) using the enumerate index (confirmed via enumerate(zip(...))).
+
+7. Filtered-out style violations
+
+    Issue: Mixed-case local variable Epsilon (PEP8 N806) inside effect_size; overly-nested ternary in the ImportError handler.
+    Fix: Noted but tolerated; kept epsilon naming local to the function and left the import message readable. (Norified: ruff isn't installed as a project dep, so a formal lint gate wasn't available — flagged as an optional follow-up.)
+
+Validation / Testing performed
+
+    py_compile + import ela → OK
+    CLI --help → OK
+    Natural sort asserts → OK
+    Empty & non-existent frame dir → clear ValueError
+    Synthetic video: scene cuts [0, 30, 50] detected correctly
+    Tamper test: spliced blob at frames 55–64 → flagged end boundary frame 64 as "candidate tamper boundary"; report JSON + PNG produced
+    Cleanup of /tmp artifacts done
+
+Remaining notes / trade-offs
+
+    Live dependency choice: The spec used "pyscenedetect"; the actual installable package is scenedetect — worth confirming you're OK with that mapping, since the orchestration script importing this module should use scenedetect too.
+    Optional polish (not done): add ruff/type-check to pyproject.toml dev deps and run a formal lint pass; consider exposing detect_scene_cuts threshold/min_scene_len as parameters.
+
+Issues & resolutions
+
+1. prnu not pip-installable → vendored clone The library has no setup.py and can't be pip installed. ensure_prnu_library() (spn.py:51) clones it into ./vendor/prnu-python, inserts it on sys.path, and raises a clear RuntimeError if clone fails. Module-load guarded import (spn.py:~169) triggers this on ImportError.
+
+2. Import-before-definition bug Originally I put the guarded try: import prnu / except: ensure_prnu_library() at the very top of the file, but ensure_prnu_library() was defined after, causing NameError. Fixed by defining ensure_prnu_library first and moving the guarded import to after it (spn.py:166–175).
+
+3. Re-running fails because git clone targets an existing dir Once the vendor dir exists, git clone errors. Fixed by only cloning when the directory is absent; if it exists, reuse it + add to path (spn.py:73–87).
+
+4. numpy 2.x breakage: OverflowError: integer -1 out of bounds for uint8 The library's inten_scale does -1 * (im - T) ** 2 on uint8, which wraps in numpy 1.x but raises in numpy 2.x. Added _patch_numpy2_compat() (spn.py:133) that rewrites that one line to float64 arithmetic on every (re)clone — a compat fix, not a PRNU reimplementation. Also flagged the numpy==1.23.5 pin in requirements.txt as a conflict we deliberately skip.
+
+5. Actual dependency list differs from the brief Brief said numpy, scipy, pillow, numba; actual repo needs numpy, pillow, pywavelets, scipy, scikit-learn, tqdm (no numba). Added pywavelets + scikit-learn via uv add; numpy kept at 2.4.6.
+
+6. estimate_compression_survival didn't forward crop_size It called score_frames_against_fingerprint without crop_size, defaulting to 512 and mismatch-failing when the fingerprint was smaller. Threaded crop_size through its signature (spn.py:452) and the pipeline call (spn.py:~629).
+
+7. aligned_cc returns ['cc'] (unnormalized) and ['ncc'] (true NCC) Brief said read ['cc'] but name it 'ncc'. Confirmed against source and (per your choice) score_frame_against_fingerprint uses aligned_cc(...)['ncc'] (spn.py:335) for the genuine normalized metric.
+
+8. Pre-existing LSP errors in frame_extractor.py Unrelated to this task — left untouched.
+Not a "bug," but worth knowing
+
+    ruff isn't in the venv → run via uvx ruff check spn.py --fix; all 5 issues (import sort, unused noqa) auto-fixed, now clean.
+    During testing, synthetic noise frame data scored at the noise floor → fingerprint_likely_usable=False and confidence "low". That's the pre-check (estimate_compression_survival) correctly refusing to produce garbage on weak PRNU, not a failure.
+
+. SPN absolute-threshold over-flagging (the main defect)
+
+    Symptom: On Me at the zoo (authentic, single-camera, but old 320×240 footage recompressed hard by YouTube), SPN flagged 143/228 (63%) frames as outliers → false "review required" verdict.
+    Root cause: detect_source_inconsistency (spn.py:307) OR-ed two checks: a robust relative MAD check and fixed absolute floors ncc < 0.01, pce < 60. The hard-coded floors are tuned for clean/uncompressed footage; on heavily recompressed clips genuine frames already sit at the noise floor, so the absolute floors fired on half the clip. The relative detector only flagged 1 frame.
+    Fix (already applied): Made the absolute floors adaptive — when a compression-survival baseline measured on the same video is available, floors become mean − k·std instead of constants (spn.py:410-427). The robust median−k·MAD check stays primary. Wired it through the call site (spn.py:651).
+    Result on the same clip: 143 → 1 outlier (frame_151, genuinely anti-correlated ncc=−0.0366 — a real anomaly warranting review).
+
+2. Second video validated the fix (no regression)
+
+    Ran Sysvideo 4K IP Camera Demo (clean, high-quality): mean_ncc=0.567, confidence=high, 18/954 (1.9%) outliers, all from the relative detector — none from absolute floors. No over-flagging; flags form two coherent scene-dip clusters (~0.44 vs 0.585 NCC). Correct behavior.
+
+3. Minor/non-issues noted (not changed)
+
+    prnu LSP "could not be resolved" warnings — expected; the library is vendored (vendor/prnu-python) and imported dynamically (spn.py:55-179). Module imports and runs cleanly.
+    ruff not installed in the project venv, so lint was verified via import check + code review rather than the tool.
+
+Internal-consistency vs absolute-authenticity (important forensic caveat)
+
+This pipeline's SPN is self-referential: the reference fingerprint is built from the same video's own leading frames (spn_reference_ratio, main.py:171; metadata caveat in main.py:190-193). Consequences:
+
+    What it can tell you: internal consistency — do all frames agree they came from the same sensor? Splicing a frame from a different camera into this video → a statistical outlier relative to the majority cluster. That's what the 1-frame flag on "Me at the zoo" and the 18-frame clusters on the IP-cam clip detect.
+    What it cannot tell you: absolute authenticity — that the whole video truly originates from camera C. It cannot detect whole-video spoofing (a video entirely synthesized or re-encoded by a different sensor gets used as its own "truth" reference), and PRNU is destroyed when a source is too heavily recompressed. The code's own docstring/doc comments acknowledge this (main.py:190; spn.py:456 estimate_compression_survival rationale about aggressive recompression).
+
+The fuse_analyses step (main.py:81-121) operationalizes this asymmetry: if SPN finds no outliers it treats the video as source-consistent and downgrades standalone-ELA splicing flags — but it never asserts the video is genuine, only that it is internally self-consistent.
+
+Bottom line: the tool is a consistency check that surfaces anomalies for manual review ("review required" is the honest verdict), not an authenticator of ground-truth provenance.

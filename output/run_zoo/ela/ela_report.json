@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "n_frames": 284,
+    "jpeg_quality": 90,
+    "changepoint_penalty": 5.0
+  },
+  "changepoints": [
+    {
+      "frame_index": 44,
+      "effect_size": 2.740929594166089,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 224,
+      "effect_size": 2.355825362117016,
+      "classification": "candidate tamper boundary"
+    },
+    {
+      "frame_index": 244,
+      "effect_size": -1.343999885991317,
+      "classification": "candidate tamper boundary"
+    }
+  ]
+}

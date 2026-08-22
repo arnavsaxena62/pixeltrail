@@ -1,0 +1,21 @@
+[project]
+name = "forensicspbl"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "google-api-python-client>=2.198.0",
+    "google-auth-oauthlib>=1.4.0",
+    "httplib2>=0.32.0",
+    "yt-dlp>=2026.6.9",
+    "opencv-python>=4.10.0",
+    "av>=12.0.0",
+    "numpy>=2.4.6",
+    "pillow>=12.3.0",
+    "ruptures>=1.1.10",
+    "scenedetect>=0.7.1",
+    "matplotlib>=3.11.1",
+    "pywavelets>=1.9.0",
+    "scikit-learn>=1.9.0",
+]

@@ -1,0 +1,2533 @@
+{
+  "metadata": {
+    "n_reference_frames": 56,
+    "n_test_frames": 228,
+    "n_scored_frames": 228,
+    "crop_size": [
+      240,
+      240,
+      3
+    ],
+    "compression_survival": {
+      "mean_ncc": 0.034132904815487565,
+      "std_ncc": 0.06741310137499394,
+      "mean_pce": 315.21641731262207,
+      "std_pce": 506.0532401209399,
+      "fingerprint_likely_usable": true
+    }
+  },
+  "confidence": "high",
+  "scores": {
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_056.jpg": {
+      "ncc": 0.25649410486221313,
+      "pce": 3130.578125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_057.jpg": {
+      "ncc": 0.16986103355884552,
+      "pce": 1368.4893798828125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_058.jpg": {
+      "ncc": 0.13694053888320923,
+      "pce": 886.8945922851562
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_059.jpg": {
+      "ncc": 0.1797472983598709,
+      "pce": 1542.9173583984375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_060.jpg": {
+      "ncc": 0.16204962134361267,
+      "pce": 1228.9716796875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_061.jpg": {
+      "ncc": 0.14023834466934204,
+      "pce": 947.945068359375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_062.jpg": {
+      "ncc": 0.15467149019241333,
+      "pce": 1140.560791015625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_063.jpg": {
+      "ncc": 0.1833087056875229,
+      "pce": 1606.23388671875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_064.jpg": {
+      "ncc": 0.17870444059371948,
+      "pce": 1501.3233642578125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_065.jpg": {
+      "ncc": 0.1540653109550476,
+      "pce": 1119.265869140625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_066.jpg": {
+      "ncc": 0.0927300825715065,
+      "pce": 409.6152038574219
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_067.jpg": {
+      "ncc": 0.05754730850458145,
+      "pce": 159.52613830566406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_068.jpg": {
+      "ncc": 0.04496997222304344,
+      "pce": 99.26950073242188
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_069.jpg": {
+      "ncc": 0.05144451558589935,
+      "pce": 125.38829040527344
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_070.jpg": {
+      "ncc": 0.027854353189468384,
+      "pce": 92.87201690673828
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_071.jpg": {
+      "ncc": 0.010244292207062244,
+      "pce": 72.61722564697266
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_072.jpg": {
+      "ncc": 0.06347328424453735,
+      "pce": 186.04141235351562
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_073.jpg": {
+      "ncc": 0.08655624836683273,
+      "pce": 357.0096130371094
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_074.jpg": {
+      "ncc": 0.0558992400765419,
+      "pce": 146.68490600585938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_075.jpg": {
+      "ncc": 0.0289464108645916,
+      "pce": 45.15788269042969
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_076.jpg": {
+      "ncc": 0.007708283141255379,
+      "pce": 94.9287338256836
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_077.jpg": {
+      "ncc": 0.0015787804732099175,
+      "pce": 73.91607666015625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_078.jpg": {
+      "ncc": 0.020919812843203545,
+      "pce": 103.11388397216797
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_079.jpg": {
+      "ncc": 0.014716574922204018,
+      "pce": 69.49651336669922
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_080.jpg": {
+      "ncc": 0.042614929378032684,
+      "pce": 85.67778015136719
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_081.jpg": {
+      "ncc": 0.08037865906953812,
+      "pce": 310.4237060546875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_082.jpg": {
+      "ncc": 0.10204251855611801,
+      "pce": 487.62286376953125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_083.jpg": {
+      "ncc": 0.041363153606653214,
+      "pce": 89.33600616455078
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_084.jpg": {
+      "ncc": 0.050986841320991516,
+      "pce": 176.2506561279297
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_085.jpg": {
+      "ncc": 0.04111343249678612,
+      "pce": 97.64170837402344
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_086.jpg": {
+      "ncc": 0.02559933252632618,
+      "pce": 125.63601684570312
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_087.jpg": {
+      "ncc": 0.0016244053840637207,
+      "pce": 58.87863540649414
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_088.jpg": {
+      "ncc": -0.011627953499555588,
+      "pce": 48.712921142578125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_089.jpg": {
+      "ncc": 0.011421695351600647,
+      "pce": 50.547340393066406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_090.jpg": {
+      "ncc": -0.0034148981794714928,
+      "pce": 82.56230926513672
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_091.jpg": {
+      "ncc": 0.026054883375763893,
+      "pce": 65.93771362304688
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_092.jpg": {
+      "ncc": 0.024188566952943802,
+      "pce": 45.08891296386719
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_093.jpg": {
+      "ncc": 0.05122333765029907,
+      "pce": 126.37423706054688
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_094.jpg": {
+      "ncc": 0.08298442512750626,
+      "pce": 324.84478759765625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_095.jpg": {
+      "ncc": 0.08878911286592484,
+      "pce": 381.3922119140625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_096.jpg": {
+      "ncc": 0.1004531979560852,
+      "pce": 478.8966979980469
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_097.jpg": {
+      "ncc": 0.10673436522483826,
+      "pce": 538.4381103515625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_098.jpg": {
+      "ncc": 0.06410003453493118,
+      "pce": 195.4613494873047
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_099.jpg": {
+      "ncc": 0.002688107779249549,
+      "pce": 58.2509880065918
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_100.jpg": {
+      "ncc": -0.0001940622751135379,
+      "pce": 65.47884368896484
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_101.jpg": {
+      "ncc": -0.00222002062946558,
+      "pce": 103.01036071777344
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_102.jpg": {
+      "ncc": 0.006474717985838652,
+      "pce": 244.19415283203125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_103.jpg": {
+      "ncc": -0.007981262169778347,
+      "pce": 280.0873718261719
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_104.jpg": {
+      "ncc": -0.0057038976810872555,
+      "pce": 91.11992645263672
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_105.jpg": {
+      "ncc": 0.010945419780910015,
+      "pce": 112.26838684082031
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_106.jpg": {
+      "ncc": 0.019239643588662148,
+      "pce": 160.3126220703125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_107.jpg": {
+      "ncc": 0.028583358973264694,
+      "pce": 141.95458984375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_108.jpg": {
+      "ncc": 0.010232746601104736,
+      "pce": 219.160400390625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_109.jpg": {
+      "ncc": 0.03396902233362198,
+      "pce": 83.2078628540039
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_110.jpg": {
+      "ncc": 0.010536478832364082,
+      "pce": 469.6353759765625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_111.jpg": {
+      "ncc": 0.012550381943583488,
+      "pce": 430.69873046875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_112.jpg": {
+      "ncc": 0.001262191217392683,
+      "pce": 129.0050811767578
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_113.jpg": {
+      "ncc": 0.0021766284480690956,
+      "pce": 182.22445678710938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_114.jpg": {
+      "ncc": -0.001622041454538703,
+      "pce": 143.2332000732422
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_115.jpg": {
+      "ncc": -0.00043192171142436564,
+      "pce": 73.75999450683594
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_116.jpg": {
+      "ncc": -0.00837249681353569,
+      "pce": 60.587242126464844
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_117.jpg": {
+      "ncc": -0.014010658487677574,
+      "pce": 69.92535400390625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_118.jpg": {
+      "ncc": 0.02301606349647045,
+      "pce": 325.2308349609375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_119.jpg": {
+      "ncc": -0.022512605413794518,
+      "pce": 323.13671875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_120.jpg": {
+      "ncc": -0.025040248408913612,
+      "pce": 262.97930908203125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_121.jpg": {
+      "ncc": -0.013698145747184753,
+      "pce": 212.362060546875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_122.jpg": {
+      "ncc": -0.003849044442176819,
+      "pce": 118.37562561035156
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_123.jpg": {
+      "ncc": -0.010625040158629417,
+      "pce": 75.34907531738281
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_124.jpg": {
+      "ncc": -0.008996411226689816,
+      "pce": 134.09280395507812
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_125.jpg": {
+      "ncc": -0.004193560220301151,
+      "pce": 178.6884002685547
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_126.jpg": {
+      "ncc": 0.0017630086513236165,
+      "pce": 45.56755447387695
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_127.jpg": {
+      "ncc": 0.06431970745325089,
+      "pce": 198.54783630371094
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_128.jpg": {
+      "ncc": 0.03604794293642044,
+      "pce": 117.23973846435547
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_129.jpg": {
+      "ncc": -0.017480358481407166,
+      "pce": 44.3769645690918
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_130.jpg": {
+      "ncc": 0.00528385816141963,
+      "pce": 49.672218322753906
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_131.jpg": {
+      "ncc": 0.002705162391066551,
+      "pce": 48.97749328613281
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_132.jpg": {
+      "ncc": 0.012145740911364555,
+      "pce": 42.21917724609375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_133.jpg": {
+      "ncc": -0.005454867612570524,
+      "pce": 55.6517219543457
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_134.jpg": {
+      "ncc": 0.008195105940103531,
+      "pce": 53.53011703491211
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_135.jpg": {
+      "ncc": -0.004093077965080738,
+      "pce": 46.60930633544922
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_136.jpg": {
+      "ncc": -0.004515513312071562,
+      "pce": 77.28305053710938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_137.jpg": {
+      "ncc": 0.0036890413612127304,
+      "pce": 57.2373046875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_138.jpg": {
+      "ncc": -0.010358412750065327,
+      "pce": 73.87506866455078
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_139.jpg": {
+      "ncc": -0.0036224876530468464,
+      "pce": 55.00128173828125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_140.jpg": {
+      "ncc": -0.0070211440324783325,
+      "pce": 80.9703598022461
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_141.jpg": {
+      "ncc": -0.004321025684475899,
+      "pce": 78.06842041015625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_142.jpg": {
+      "ncc": -0.009585024788975716,
+      "pce": 63.62202835083008
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_143.jpg": {
+      "ncc": -0.009915669448673725,
+      "pce": 76.01020812988281
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_144.jpg": {
+      "ncc": 0.0006369919865392148,
+      "pce": 76.34553527832031
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_145.jpg": {
+      "ncc": -0.01722656562924385,
+      "pce": 112.6791763305664
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_146.jpg": {
+      "ncc": -0.021901478990912437,
+      "pce": 71.96564483642578
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_147.jpg": {
+      "ncc": -0.017157070338726044,
+      "pce": 44.67438888549805
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_148.jpg": {
+      "ncc": -0.01948593184351921,
+      "pce": 58.64228439331055
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_149.jpg": {
+      "ncc": -0.015894075855612755,
+      "pce": 90.44083404541016
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_150.jpg": {
+      "ncc": -0.025187913328409195,
+      "pce": 117.34124755859375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_151.jpg": {
+      "ncc": -0.036570046097040176,
+      "pce": 130.29286193847656
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_152.jpg": {
+      "ncc": -0.015135806985199451,
+      "pce": 288.8606872558594
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_153.jpg": {
+      "ncc": -0.0031480551697313786,
+      "pce": 146.915283203125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_154.jpg": {
+      "ncc": -0.0014760912163183093,
+      "pce": 116.94697570800781
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_155.jpg": {
+      "ncc": -0.014482840895652771,
+      "pce": 116.35509490966797
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_156.jpg": {
+      "ncc": 0.017597274854779243,
+      "pce": 144.90089416503906
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_157.jpg": {
+      "ncc": 0.007705696392804384,
+      "pce": 120.87324523925781
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_158.jpg": {
+      "ncc": 0.021515769883990288,
+      "pce": 87.27761840820312
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_159.jpg": {
+      "ncc": 0.04545023664832115,
+      "pce": 97.94134521484375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_160.jpg": {
+      "ncc": 0.05451534688472748,
+      "pce": 141.08663940429688
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_161.jpg": {
+      "ncc": 0.048865143209695816,
+      "pce": 111.00662231445312
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_162.jpg": {
+      "ncc": 0.0846782848238945,
+      "pce": 341.876953125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_163.jpg": {
+      "ncc": 0.08247923105955124,
+      "pce": 319.0089111328125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_164.jpg": {
+      "ncc": 0.03617382422089577,
+      "pce": 62.182220458984375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_165.jpg": {
+      "ncc": 0.03803567960858345,
+      "pce": 68.4534912109375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_166.jpg": {
+      "ncc": 0.07835514843463898,
+      "pce": 292.46832275390625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_167.jpg": {
+      "ncc": 0.05818198248744011,
+      "pce": 158.3592987060547
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_168.jpg": {
+      "ncc": 0.015804482623934746,
+      "pce": 74.39203643798828
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_169.jpg": {
+      "ncc": 0.029840493574738503,
+      "pce": 52.9854850769043
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_170.jpg": {
+      "ncc": 0.039491645991802216,
+      "pce": 100.07911682128906
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_171.jpg": {
+      "ncc": 0.008922743611037731,
+      "pce": 75.49295806884766
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_172.jpg": {
+      "ncc": 0.014918425120413303,
+      "pce": 53.09407424926758
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_173.jpg": {
+      "ncc": 0.017438357695937157,
+      "pce": 62.144954681396484
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_174.jpg": {
+      "ncc": -0.017214329913258553,
+      "pce": 57.499000549316406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_175.jpg": {
+      "ncc": -0.016414206475019455,
+      "pce": 41.2910270690918
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_176.jpg": {
+      "ncc": -0.001192440278828144,
+      "pce": 83.30521392822266
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_177.jpg": {
+      "ncc": 0.009601701982319355,
+      "pce": 109.26006317138672
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_178.jpg": {
+      "ncc": 0.02192843146622181,
+      "pce": 132.20199584960938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_179.jpg": {
+      "ncc": -0.02269066870212555,
+      "pce": 62.98264694213867
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_180.jpg": {
+      "ncc": -0.01967356726527214,
+      "pce": 84.55939483642578
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_181.jpg": {
+      "ncc": 0.0027561902534216642,
+      "pce": 68.0602035522461
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_182.jpg": {
+      "ncc": 0.038072168827056885,
+      "pce": 96.15849304199219
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_183.jpg": {
+      "ncc": 0.0011371345026418567,
+      "pce": 69.32901763916016
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_184.jpg": {
+      "ncc": -0.008682680316269398,
+      "pce": 43.83107376098633
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_185.jpg": {
+      "ncc": 0.02085348591208458,
+      "pce": 49.943824768066406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_186.jpg": {
+      "ncc": 0.00950492825359106,
+      "pce": 57.345035552978516
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_187.jpg": {
+      "ncc": 0.007924619130790234,
+      "pce": 45.50850296020508
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_188.jpg": {
+      "ncc": 0.013964924961328506,
+      "pce": 41.69227600097656
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_189.jpg": {
+      "ncc": 0.01515418291091919,
+      "pce": 57.32400131225586
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_190.jpg": {
+      "ncc": 0.004680278245359659,
+      "pce": 46.56109619140625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_191.jpg": {
+      "ncc": 0.021573562175035477,
+      "pce": 94.45582580566406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_192.jpg": {
+      "ncc": 0.00141349236946553,
+      "pce": 82.20328521728516
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_193.jpg": {
+      "ncc": 0.0010989189613610506,
+      "pce": 179.4496612548828
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_194.jpg": {
+      "ncc": 0.012700588442385197,
+      "pce": 99.67277526855469
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_195.jpg": {
+      "ncc": 0.0049940976314246655,
+      "pce": 163.65219116210938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_196.jpg": {
+      "ncc": 0.003158716019243002,
+      "pce": 229.7414093017578
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_197.jpg": {
+      "ncc": -0.007975687272846699,
+      "pce": 191.1790313720703
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_198.jpg": {
+      "ncc": 0.0074317180551588535,
+      "pce": 112.11743927001953
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_199.jpg": {
+      "ncc": 0.0085116196423769,
+      "pce": 43.868873596191406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_200.jpg": {
+      "ncc": 0.009068545885384083,
+      "pce": 54.339263916015625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_201.jpg": {
+      "ncc": 0.011758602224290371,
+      "pce": 77.3472900390625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_202.jpg": {
+      "ncc": 0.02273431234061718,
+      "pce": 54.92179489135742
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_203.jpg": {
+      "ncc": 0.01313945185393095,
+      "pce": 64.18126678466797
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_204.jpg": {
+      "ncc": 0.01133667677640915,
+      "pce": 73.37647247314453
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_205.jpg": {
+      "ncc": 0.024900391697883606,
+      "pce": 60.66434860229492
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_206.jpg": {
+      "ncc": 0.007617487106472254,
+      "pce": 63.26287841796875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_207.jpg": {
+      "ncc": -0.0043016467243433,
+      "pce": 47.010520935058594
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_208.jpg": {
+      "ncc": 0.0063025145791471004,
+      "pce": 55.219669342041016
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_209.jpg": {
+      "ncc": 0.010463454760611057,
+      "pce": 44.94406509399414
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_210.jpg": {
+      "ncc": -0.005549638066440821,
+      "pce": 72.14900970458984
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_211.jpg": {
+      "ncc": 0.004159533418715,
+      "pce": 83.08274841308594
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_212.jpg": {
+      "ncc": -0.007645988836884499,
+      "pce": 49.634769439697266
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_213.jpg": {
+      "ncc": 0.004498426802456379,
+      "pce": 52.410133361816406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_214.jpg": {
+      "ncc": 0.02114231325685978,
+      "pce": 71.5074462890625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_215.jpg": {
+      "ncc": 0.004393727984279394,
+      "pce": 81.96617126464844
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_216.jpg": {
+      "ncc": -0.0013509158743545413,
+      "pce": 52.86438751220703
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_217.jpg": {
+      "ncc": -0.0026965581346303225,
+      "pce": 63.391929626464844
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_218.jpg": {
+      "ncc": 0.023182446137070656,
+      "pce": 61.93049621582031
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_219.jpg": {
+      "ncc": 0.016936184838414192,
+      "pce": 84.40324401855469
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_220.jpg": {
+      "ncc": 0.008941876702010632,
+      "pce": 103.15400695800781
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_221.jpg": {
+      "ncc": 0.0025956686586141586,
+      "pce": 52.61113357543945
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_222.jpg": {
+      "ncc": 0.010423758998513222,
+      "pce": 52.47079849243164
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_223.jpg": {
+      "ncc": 0.026950201019644737,
+      "pce": 64.9036865234375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_224.jpg": {
+      "ncc": -0.005652307067066431,
+      "pce": 52.635704040527344
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_225.jpg": {
+      "ncc": -0.00789288803935051,
+      "pce": 51.59302520751953
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_226.jpg": {
+      "ncc": -0.025808734819293022,
+      "pce": 60.87268829345703
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_227.jpg": {
+      "ncc": -0.019084226340055466,
+      "pce": 111.3765869140625
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_228.jpg": {
+      "ncc": -0.0013793243560940027,
+      "pce": 349.0072021484375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_229.jpg": {
+      "ncc": -0.0018928033532574773,
+      "pce": 59.660858154296875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_230.jpg": {
+      "ncc": 0.0064420937560498714,
+      "pce": 55.03059387207031
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_231.jpg": {
+      "ncc": -0.0006638631457462907,
+      "pce": 93.48774719238281
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_232.jpg": {
+      "ncc": 0.012063976377248764,
+      "pce": 107.33291625976562
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_233.jpg": {
+      "ncc": 0.0043801479041576385,
+      "pce": 152.25209045410156
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_234.jpg": {
+      "ncc": -0.0023668883368372917,
+      "pce": 182.7938995361328
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_235.jpg": {
+      "ncc": 0.02006879262626171,
+      "pce": 64.97529602050781
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_236.jpg": {
+      "ncc": 0.002081179991364479,
+      "pce": 62.43370819091797
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_237.jpg": {
+      "ncc": 0.0018024591263383627,
+      "pce": 64.50652313232422
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_238.jpg": {
+      "ncc": -0.006788621190935373,
+      "pce": 47.27104568481445
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_239.jpg": {
+      "ncc": -0.0003973883867729455,
+      "pce": 56.323848724365234
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_240.jpg": {
+      "ncc": 0.002180776558816433,
+      "pce": 61.043521881103516
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_241.jpg": {
+      "ncc": -0.0006795936496928334,
+      "pce": 79.41575622558594
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_242.jpg": {
+      "ncc": -0.0038281918969005346,
+      "pce": 89.91250610351562
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_243.jpg": {
+      "ncc": 0.0009800035040825605,
+      "pce": 43.68538284301758
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_244.jpg": {
+      "ncc": 0.007642393000423908,
+      "pce": 46.15787887573242
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_245.jpg": {
+      "ncc": 0.0007015984156168997,
+      "pce": 58.460723876953125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_246.jpg": {
+      "ncc": 0.005121184512972832,
+      "pce": 74.68017578125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_247.jpg": {
+      "ncc": 0.003049798309803009,
+      "pce": 52.62761688232422
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_248.jpg": {
+      "ncc": 0.00992632657289505,
+      "pce": 73.01716613769531
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_249.jpg": {
+      "ncc": -0.0058520641177892685,
+      "pce": 58.07787322998047
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_250.jpg": {
+      "ncc": 9.294563642470166e-05,
+      "pce": 53.639869689941406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_251.jpg": {
+      "ncc": -0.004337834659963846,
+      "pce": 72.40491485595703
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_252.jpg": {
+      "ncc": -0.020173925906419754,
+      "pce": 62.75476837158203
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_253.jpg": {
+      "ncc": -0.02251419425010681,
+      "pce": 57.61582946777344
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_254.jpg": {
+      "ncc": 0.0028207588475197554,
+      "pce": 58.869117736816406
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_255.jpg": {
+      "ncc": 0.0024972569663077593,
+      "pce": 54.03359603881836
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_256.jpg": {
+      "ncc": 0.0015630569541826844,
+      "pce": 59.97121047973633
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_257.jpg": {
+      "ncc": -0.01208104845136404,
+      "pce": 53.31035232543945
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_258.jpg": {
+      "ncc": 0.022642627358436584,
+      "pce": 67.41670227050781
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_259.jpg": {
+      "ncc": 0.005636535584926605,
+      "pce": 53.85657501220703
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_260.jpg": {
+      "ncc": 0.010892452672123909,
+      "pce": 89.57366180419922
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_261.jpg": {
+      "ncc": 0.016106316819787025,
+      "pce": 85.90115356445312
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_262.jpg": {
+      "ncc": 0.019247597083449364,
+      "pce": 54.745304107666016
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_263.jpg": {
+      "ncc": 0.0311738271266222,
+      "pce": 76.73764038085938
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_264.jpg": {
+      "ncc": 0.01724492944777012,
+      "pce": 86.39627838134766
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_265.jpg": {
+      "ncc": 0.01797405444085598,
+      "pce": 62.17042541503906
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_266.jpg": {
+      "ncc": 0.01165806595236063,
+      "pce": 184.30364990234375
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_267.jpg": {
+      "ncc": 0.0006190211279317737,
+      "pce": 208.6376953125
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_268.jpg": {
+      "ncc": -0.002275661565363407,
+      "pce": 169.49044799804688
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_269.jpg": {
+      "ncc": -0.011412178166210651,
+      "pce": 70.99292755126953
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_270.jpg": {
+      "ncc": 0.0005112154758535326,
+      "pce": 49.409828186035156
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_271.jpg": {
+      "ncc": -0.0004757239075843245,
+      "pce": 47.93524169921875
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_272.jpg": {
+      "ncc": -0.012806580401957035,
+      "pce": 55.33708190917969
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_273.jpg": {
+      "ncc": 0.0029137805104255676,
+      "pce": 64.97761535644531
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_274.jpg": {
+      "ncc": 0.021928738802671432,
+      "pce": 71.64154815673828
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_275.jpg": {
+      "ncc": 0.012377600185573101,
+      "pce": 106.5757827758789
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_276.jpg": {
+      "ncc": 0.009083660319447517,
+      "pce": 47.51532745361328
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_277.jpg": {
+      "ncc": -0.002330903895199299,
+      "pce": 72.70866394042969
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_278.jpg": {
+      "ncc": 0.017552388831973076,
+      "pce": 55.23524856567383
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_279.jpg": {
+      "ncc": -0.0005011532339267433,
+      "pce": 40.27494812011719
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_280.jpg": {
+      "ncc": 0.014889945276081562,
+      "pce": 42.71815490722656
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_281.jpg": {
+      "ncc": 0.010723935440182686,
+      "pce": 65.77542877197266
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_282.jpg": {
+      "ncc": 0.014183198101818562,
+      "pce": 61.81989669799805
+    },
+    "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_283.jpg": {
+      "ncc": 0.012746286578476429,
+      "pce": 78.00428009033203
+    }
+  },
+  "outliers": [
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_056.jpg",
+      "ncc": 0.25649410486221313,
+      "pce": 3130.578125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_057.jpg",
+      "ncc": 0.16986103355884552,
+      "pce": 1368.4893798828125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_058.jpg",
+      "ncc": 0.13694053888320923,
+      "pce": 886.8945922851562,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_059.jpg",
+      "ncc": 0.1797472983598709,
+      "pce": 1542.9173583984375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_060.jpg",
+      "ncc": 0.16204962134361267,
+      "pce": 1228.9716796875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_061.jpg",
+      "ncc": 0.14023834466934204,
+      "pce": 947.945068359375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_062.jpg",
+      "ncc": 0.15467149019241333,
+      "pce": 1140.560791015625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_063.jpg",
+      "ncc": 0.1833087056875229,
+      "pce": 1606.23388671875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_064.jpg",
+      "ncc": 0.17870444059371948,
+      "pce": 1501.3233642578125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_065.jpg",
+      "ncc": 0.1540653109550476,
+      "pce": 1119.265869140625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_066.jpg",
+      "ncc": 0.0927300825715065,
+      "pce": 409.6152038574219,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_067.jpg",
+      "ncc": 0.05754730850458145,
+      "pce": 159.52613830566406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_068.jpg",
+      "ncc": 0.04496997222304344,
+      "pce": 99.26950073242188,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_069.jpg",
+      "ncc": 0.05144451558589935,
+      "pce": 125.38829040527344,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_070.jpg",
+      "ncc": 0.027854353189468384,
+      "pce": 92.87201690673828,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_071.jpg",
+      "ncc": 0.010244292207062244,
+      "pce": 72.61722564697266,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_072.jpg",
+      "ncc": 0.06347328424453735,
+      "pce": 186.04141235351562,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_073.jpg",
+      "ncc": 0.08655624836683273,
+      "pce": 357.0096130371094,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_074.jpg",
+      "ncc": 0.0558992400765419,
+      "pce": 146.68490600585938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_075.jpg",
+      "ncc": 0.0289464108645916,
+      "pce": 45.15788269042969,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_076.jpg",
+      "ncc": 0.007708283141255379,
+      "pce": 94.9287338256836,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_077.jpg",
+      "ncc": 0.0015787804732099175,
+      "pce": 73.91607666015625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_078.jpg",
+      "ncc": 0.020919812843203545,
+      "pce": 103.11388397216797,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_079.jpg",
+      "ncc": 0.014716574922204018,
+      "pce": 69.49651336669922,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_080.jpg",
+      "ncc": 0.042614929378032684,
+      "pce": 85.67778015136719,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_081.jpg",
+      "ncc": 0.08037865906953812,
+      "pce": 310.4237060546875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_082.jpg",
+      "ncc": 0.10204251855611801,
+      "pce": 487.62286376953125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_083.jpg",
+      "ncc": 0.041363153606653214,
+      "pce": 89.33600616455078,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_084.jpg",
+      "ncc": 0.050986841320991516,
+      "pce": 176.2506561279297,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_085.jpg",
+      "ncc": 0.04111343249678612,
+      "pce": 97.64170837402344,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_086.jpg",
+      "ncc": 0.02559933252632618,
+      "pce": 125.63601684570312,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_087.jpg",
+      "ncc": 0.0016244053840637207,
+      "pce": 58.87863540649414,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_088.jpg",
+      "ncc": -0.011627953499555588,
+      "pce": 48.712921142578125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_089.jpg",
+      "ncc": 0.011421695351600647,
+      "pce": 50.547340393066406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_090.jpg",
+      "ncc": -0.0034148981794714928,
+      "pce": 82.56230926513672,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_091.jpg",
+      "ncc": 0.026054883375763893,
+      "pce": 65.93771362304688,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_092.jpg",
+      "ncc": 0.024188566952943802,
+      "pce": 45.08891296386719,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_093.jpg",
+      "ncc": 0.05122333765029907,
+      "pce": 126.37423706054688,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_094.jpg",
+      "ncc": 0.08298442512750626,
+      "pce": 324.84478759765625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_095.jpg",
+      "ncc": 0.08878911286592484,
+      "pce": 381.3922119140625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_096.jpg",
+      "ncc": 0.1004531979560852,
+      "pce": 478.8966979980469,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_097.jpg",
+      "ncc": 0.10673436522483826,
+      "pce": 538.4381103515625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_098.jpg",
+      "ncc": 0.06410003453493118,
+      "pce": 195.4613494873047,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_099.jpg",
+      "ncc": 0.002688107779249549,
+      "pce": 58.2509880065918,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_100.jpg",
+      "ncc": -0.0001940622751135379,
+      "pce": 65.47884368896484,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_101.jpg",
+      "ncc": -0.00222002062946558,
+      "pce": 103.01036071777344,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_102.jpg",
+      "ncc": 0.006474717985838652,
+      "pce": 244.19415283203125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_103.jpg",
+      "ncc": -0.007981262169778347,
+      "pce": 280.0873718261719,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_104.jpg",
+      "ncc": -0.0057038976810872555,
+      "pce": 91.11992645263672,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_105.jpg",
+      "ncc": 0.010945419780910015,
+      "pce": 112.26838684082031,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_106.jpg",
+      "ncc": 0.019239643588662148,
+      "pce": 160.3126220703125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_107.jpg",
+      "ncc": 0.028583358973264694,
+      "pce": 141.95458984375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_108.jpg",
+      "ncc": 0.010232746601104736,
+      "pce": 219.160400390625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_109.jpg",
+      "ncc": 0.03396902233362198,
+      "pce": 83.2078628540039,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_110.jpg",
+      "ncc": 0.010536478832364082,
+      "pce": 469.6353759765625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_111.jpg",
+      "ncc": 0.012550381943583488,
+      "pce": 430.69873046875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_112.jpg",
+      "ncc": 0.001262191217392683,
+      "pce": 129.0050811767578,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_113.jpg",
+      "ncc": 0.0021766284480690956,
+      "pce": 182.22445678710938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_114.jpg",
+      "ncc": -0.001622041454538703,
+      "pce": 143.2332000732422,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_115.jpg",
+      "ncc": -0.00043192171142436564,
+      "pce": 73.75999450683594,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_116.jpg",
+      "ncc": -0.00837249681353569,
+      "pce": 60.587242126464844,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_117.jpg",
+      "ncc": -0.014010658487677574,
+      "pce": 69.92535400390625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_118.jpg",
+      "ncc": 0.02301606349647045,
+      "pce": 325.2308349609375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_119.jpg",
+      "ncc": -0.022512605413794518,
+      "pce": 323.13671875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_120.jpg",
+      "ncc": -0.025040248408913612,
+      "pce": 262.97930908203125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_121.jpg",
+      "ncc": -0.013698145747184753,
+      "pce": 212.362060546875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_122.jpg",
+      "ncc": -0.003849044442176819,
+      "pce": 118.37562561035156,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_123.jpg",
+      "ncc": -0.010625040158629417,
+      "pce": 75.34907531738281,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_124.jpg",
+      "ncc": -0.008996411226689816,
+      "pce": 134.09280395507812,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_125.jpg",
+      "ncc": -0.004193560220301151,
+      "pce": 178.6884002685547,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_126.jpg",
+      "ncc": 0.0017630086513236165,
+      "pce": 45.56755447387695,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_127.jpg",
+      "ncc": 0.06431970745325089,
+      "pce": 198.54783630371094,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_128.jpg",
+      "ncc": 0.03604794293642044,
+      "pce": 117.23973846435547,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_129.jpg",
+      "ncc": -0.017480358481407166,
+      "pce": 44.3769645690918,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_130.jpg",
+      "ncc": 0.00528385816141963,
+      "pce": 49.672218322753906,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_131.jpg",
+      "ncc": 0.002705162391066551,
+      "pce": 48.97749328613281,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_132.jpg",
+      "ncc": 0.012145740911364555,
+      "pce": 42.21917724609375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_133.jpg",
+      "ncc": -0.005454867612570524,
+      "pce": 55.6517219543457,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_134.jpg",
+      "ncc": 0.008195105940103531,
+      "pce": 53.53011703491211,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_135.jpg",
+      "ncc": -0.004093077965080738,
+      "pce": 46.60930633544922,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_136.jpg",
+      "ncc": -0.004515513312071562,
+      "pce": 77.28305053710938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_137.jpg",
+      "ncc": 0.0036890413612127304,
+      "pce": 57.2373046875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_138.jpg",
+      "ncc": -0.010358412750065327,
+      "pce": 73.87506866455078,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_139.jpg",
+      "ncc": -0.0036224876530468464,
+      "pce": 55.00128173828125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_140.jpg",
+      "ncc": -0.0070211440324783325,
+      "pce": 80.9703598022461,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_141.jpg",
+      "ncc": -0.004321025684475899,
+      "pce": 78.06842041015625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_142.jpg",
+      "ncc": -0.009585024788975716,
+      "pce": 63.62202835083008,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_143.jpg",
+      "ncc": -0.009915669448673725,
+      "pce": 76.01020812988281,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_144.jpg",
+      "ncc": 0.0006369919865392148,
+      "pce": 76.34553527832031,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_145.jpg",
+      "ncc": -0.01722656562924385,
+      "pce": 112.6791763305664,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_146.jpg",
+      "ncc": -0.021901478990912437,
+      "pce": 71.96564483642578,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_147.jpg",
+      "ncc": -0.017157070338726044,
+      "pce": 44.67438888549805,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_148.jpg",
+      "ncc": -0.01948593184351921,
+      "pce": 58.64228439331055,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_149.jpg",
+      "ncc": -0.015894075855612755,
+      "pce": 90.44083404541016,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_150.jpg",
+      "ncc": -0.025187913328409195,
+      "pce": 117.34124755859375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_151.jpg",
+      "ncc": -0.036570046097040176,
+      "pce": 130.29286193847656,
+      "is_outlier": true,
+      "reason": "ncc below median - k*MAD"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_152.jpg",
+      "ncc": -0.015135806985199451,
+      "pce": 288.8606872558594,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_153.jpg",
+      "ncc": -0.0031480551697313786,
+      "pce": 146.915283203125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_154.jpg",
+      "ncc": -0.0014760912163183093,
+      "pce": 116.94697570800781,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_155.jpg",
+      "ncc": -0.014482840895652771,
+      "pce": 116.35509490966797,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_156.jpg",
+      "ncc": 0.017597274854779243,
+      "pce": 144.90089416503906,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_157.jpg",
+      "ncc": 0.007705696392804384,
+      "pce": 120.87324523925781,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_158.jpg",
+      "ncc": 0.021515769883990288,
+      "pce": 87.27761840820312,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_159.jpg",
+      "ncc": 0.04545023664832115,
+      "pce": 97.94134521484375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_160.jpg",
+      "ncc": 0.05451534688472748,
+      "pce": 141.08663940429688,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_161.jpg",
+      "ncc": 0.048865143209695816,
+      "pce": 111.00662231445312,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_162.jpg",
+      "ncc": 0.0846782848238945,
+      "pce": 341.876953125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_163.jpg",
+      "ncc": 0.08247923105955124,
+      "pce": 319.0089111328125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_164.jpg",
+      "ncc": 0.03617382422089577,
+      "pce": 62.182220458984375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_165.jpg",
+      "ncc": 0.03803567960858345,
+      "pce": 68.4534912109375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_166.jpg",
+      "ncc": 0.07835514843463898,
+      "pce": 292.46832275390625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_167.jpg",
+      "ncc": 0.05818198248744011,
+      "pce": 158.3592987060547,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_168.jpg",
+      "ncc": 0.015804482623934746,
+      "pce": 74.39203643798828,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_169.jpg",
+      "ncc": 0.029840493574738503,
+      "pce": 52.9854850769043,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_170.jpg",
+      "ncc": 0.039491645991802216,
+      "pce": 100.07911682128906,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_171.jpg",
+      "ncc": 0.008922743611037731,
+      "pce": 75.49295806884766,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_172.jpg",
+      "ncc": 0.014918425120413303,
+      "pce": 53.09407424926758,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_173.jpg",
+      "ncc": 0.017438357695937157,
+      "pce": 62.144954681396484,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_174.jpg",
+      "ncc": -0.017214329913258553,
+      "pce": 57.499000549316406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_175.jpg",
+      "ncc": -0.016414206475019455,
+      "pce": 41.2910270690918,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_176.jpg",
+      "ncc": -0.001192440278828144,
+      "pce": 83.30521392822266,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_177.jpg",
+      "ncc": 0.009601701982319355,
+      "pce": 109.26006317138672,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_178.jpg",
+      "ncc": 0.02192843146622181,
+      "pce": 132.20199584960938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_179.jpg",
+      "ncc": -0.02269066870212555,
+      "pce": 62.98264694213867,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_180.jpg",
+      "ncc": -0.01967356726527214,
+      "pce": 84.55939483642578,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_181.jpg",
+      "ncc": 0.0027561902534216642,
+      "pce": 68.0602035522461,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_182.jpg",
+      "ncc": 0.038072168827056885,
+      "pce": 96.15849304199219,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_183.jpg",
+      "ncc": 0.0011371345026418567,
+      "pce": 69.32901763916016,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_184.jpg",
+      "ncc": -0.008682680316269398,
+      "pce": 43.83107376098633,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_185.jpg",
+      "ncc": 0.02085348591208458,
+      "pce": 49.943824768066406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_186.jpg",
+      "ncc": 0.00950492825359106,
+      "pce": 57.345035552978516,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_187.jpg",
+      "ncc": 0.007924619130790234,
+      "pce": 45.50850296020508,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_188.jpg",
+      "ncc": 0.013964924961328506,
+      "pce": 41.69227600097656,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_189.jpg",
+      "ncc": 0.01515418291091919,
+      "pce": 57.32400131225586,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_190.jpg",
+      "ncc": 0.004680278245359659,
+      "pce": 46.56109619140625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_191.jpg",
+      "ncc": 0.021573562175035477,
+      "pce": 94.45582580566406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_192.jpg",
+      "ncc": 0.00141349236946553,
+      "pce": 82.20328521728516,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_193.jpg",
+      "ncc": 0.0010989189613610506,
+      "pce": 179.4496612548828,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_194.jpg",
+      "ncc": 0.012700588442385197,
+      "pce": 99.67277526855469,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_195.jpg",
+      "ncc": 0.0049940976314246655,
+      "pce": 163.65219116210938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_196.jpg",
+      "ncc": 0.003158716019243002,
+      "pce": 229.7414093017578,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_197.jpg",
+      "ncc": -0.007975687272846699,
+      "pce": 191.1790313720703,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_198.jpg",
+      "ncc": 0.0074317180551588535,
+      "pce": 112.11743927001953,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_199.jpg",
+      "ncc": 0.0085116196423769,
+      "pce": 43.868873596191406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_200.jpg",
+      "ncc": 0.009068545885384083,
+      "pce": 54.339263916015625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_201.jpg",
+      "ncc": 0.011758602224290371,
+      "pce": 77.3472900390625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_202.jpg",
+      "ncc": 0.02273431234061718,
+      "pce": 54.92179489135742,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_203.jpg",
+      "ncc": 0.01313945185393095,
+      "pce": 64.18126678466797,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_204.jpg",
+      "ncc": 0.01133667677640915,
+      "pce": 73.37647247314453,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_205.jpg",
+      "ncc": 0.024900391697883606,
+      "pce": 60.66434860229492,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_206.jpg",
+      "ncc": 0.007617487106472254,
+      "pce": 63.26287841796875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_207.jpg",
+      "ncc": -0.0043016467243433,
+      "pce": 47.010520935058594,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_208.jpg",
+      "ncc": 0.0063025145791471004,
+      "pce": 55.219669342041016,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_209.jpg",
+      "ncc": 0.010463454760611057,
+      "pce": 44.94406509399414,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_210.jpg",
+      "ncc": -0.005549638066440821,
+      "pce": 72.14900970458984,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_211.jpg",
+      "ncc": 0.004159533418715,
+      "pce": 83.08274841308594,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_212.jpg",
+      "ncc": -0.007645988836884499,
+      "pce": 49.634769439697266,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_213.jpg",
+      "ncc": 0.004498426802456379,
+      "pce": 52.410133361816406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_214.jpg",
+      "ncc": 0.02114231325685978,
+      "pce": 71.5074462890625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_215.jpg",
+      "ncc": 0.004393727984279394,
+      "pce": 81.96617126464844,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_216.jpg",
+      "ncc": -0.0013509158743545413,
+      "pce": 52.86438751220703,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_217.jpg",
+      "ncc": -0.0026965581346303225,
+      "pce": 63.391929626464844,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_218.jpg",
+      "ncc": 0.023182446137070656,
+      "pce": 61.93049621582031,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_219.jpg",
+      "ncc": 0.016936184838414192,
+      "pce": 84.40324401855469,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_220.jpg",
+      "ncc": 0.008941876702010632,
+      "pce": 103.15400695800781,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_221.jpg",
+      "ncc": 0.0025956686586141586,
+      "pce": 52.61113357543945,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_222.jpg",
+      "ncc": 0.010423758998513222,
+      "pce": 52.47079849243164,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_223.jpg",
+      "ncc": 0.026950201019644737,
+      "pce": 64.9036865234375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_224.jpg",
+      "ncc": -0.005652307067066431,
+      "pce": 52.635704040527344,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_225.jpg",
+      "ncc": -0.00789288803935051,
+      "pce": 51.59302520751953,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_226.jpg",
+      "ncc": -0.025808734819293022,
+      "pce": 60.87268829345703,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_227.jpg",
+      "ncc": -0.019084226340055466,
+      "pce": 111.3765869140625,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_228.jpg",
+      "ncc": -0.0013793243560940027,
+      "pce": 349.0072021484375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_229.jpg",
+      "ncc": -0.0018928033532574773,
+      "pce": 59.660858154296875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_230.jpg",
+      "ncc": 0.0064420937560498714,
+      "pce": 55.03059387207031,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_231.jpg",
+      "ncc": -0.0006638631457462907,
+      "pce": 93.48774719238281,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_232.jpg",
+      "ncc": 0.012063976377248764,
+      "pce": 107.33291625976562,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_233.jpg",
+      "ncc": 0.0043801479041576385,
+      "pce": 152.25209045410156,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_234.jpg",
+      "ncc": -0.0023668883368372917,
+      "pce": 182.7938995361328,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_235.jpg",
+      "ncc": 0.02006879262626171,
+      "pce": 64.97529602050781,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_236.jpg",
+      "ncc": 0.002081179991364479,
+      "pce": 62.43370819091797,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_237.jpg",
+      "ncc": 0.0018024591263383627,
+      "pce": 64.50652313232422,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_238.jpg",
+      "ncc": -0.006788621190935373,
+      "pce": 47.27104568481445,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_239.jpg",
+      "ncc": -0.0003973883867729455,
+      "pce": 56.323848724365234,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_240.jpg",
+      "ncc": 0.002180776558816433,
+      "pce": 61.043521881103516,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_241.jpg",
+      "ncc": -0.0006795936496928334,
+      "pce": 79.41575622558594,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_242.jpg",
+      "ncc": -0.0038281918969005346,
+      "pce": 89.91250610351562,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_243.jpg",
+      "ncc": 0.0009800035040825605,
+      "pce": 43.68538284301758,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_244.jpg",
+      "ncc": 0.007642393000423908,
+      "pce": 46.15787887573242,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_245.jpg",
+      "ncc": 0.0007015984156168997,
+      "pce": 58.460723876953125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_246.jpg",
+      "ncc": 0.005121184512972832,
+      "pce": 74.68017578125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_247.jpg",
+      "ncc": 0.003049798309803009,
+      "pce": 52.62761688232422,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_248.jpg",
+      "ncc": 0.00992632657289505,
+      "pce": 73.01716613769531,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_249.jpg",
+      "ncc": -0.0058520641177892685,
+      "pce": 58.07787322998047,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_250.jpg",
+      "ncc": 9.294563642470166e-05,
+      "pce": 53.639869689941406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_251.jpg",
+      "ncc": -0.004337834659963846,
+      "pce": 72.40491485595703,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_252.jpg",
+      "ncc": -0.020173925906419754,
+      "pce": 62.75476837158203,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_253.jpg",
+      "ncc": -0.02251419425010681,
+      "pce": 57.61582946777344,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_254.jpg",
+      "ncc": 0.0028207588475197554,
+      "pce": 58.869117736816406,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_255.jpg",
+      "ncc": 0.0024972569663077593,
+      "pce": 54.03359603881836,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_256.jpg",
+      "ncc": 0.0015630569541826844,
+      "pce": 59.97121047973633,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_257.jpg",
+      "ncc": -0.01208104845136404,
+      "pce": 53.31035232543945,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_258.jpg",
+      "ncc": 0.022642627358436584,
+      "pce": 67.41670227050781,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_259.jpg",
+      "ncc": 0.005636535584926605,
+      "pce": 53.85657501220703,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_260.jpg",
+      "ncc": 0.010892452672123909,
+      "pce": 89.57366180419922,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_261.jpg",
+      "ncc": 0.016106316819787025,
+      "pce": 85.90115356445312,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_262.jpg",
+      "ncc": 0.019247597083449364,
+      "pce": 54.745304107666016,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_263.jpg",
+      "ncc": 0.0311738271266222,
+      "pce": 76.73764038085938,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_264.jpg",
+      "ncc": 0.01724492944777012,
+      "pce": 86.39627838134766,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_265.jpg",
+      "ncc": 0.01797405444085598,
+      "pce": 62.17042541503906,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_266.jpg",
+      "ncc": 0.01165806595236063,
+      "pce": 184.30364990234375,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_267.jpg",
+      "ncc": 0.0006190211279317737,
+      "pce": 208.6376953125,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_268.jpg",
+      "ncc": -0.002275661565363407,
+      "pce": 169.49044799804688,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_269.jpg",
+      "ncc": -0.011412178166210651,
+      "pce": 70.99292755126953,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_270.jpg",
+      "ncc": 0.0005112154758535326,
+      "pce": 49.409828186035156,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_271.jpg",
+      "ncc": -0.0004757239075843245,
+      "pce": 47.93524169921875,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_272.jpg",
+      "ncc": -0.012806580401957035,
+      "pce": 55.33708190917969,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_273.jpg",
+      "ncc": 0.0029137805104255676,
+      "pce": 64.97761535644531,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_274.jpg",
+      "ncc": 0.021928738802671432,
+      "pce": 71.64154815673828,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_275.jpg",
+      "ncc": 0.012377600185573101,
+      "pce": 106.5757827758789,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_276.jpg",
+      "ncc": 0.009083660319447517,
+      "pce": 47.51532745361328,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_277.jpg",
+      "ncc": -0.002330903895199299,
+      "pce": 72.70866394042969,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_278.jpg",
+      "ncc": 0.017552388831973076,
+      "pce": 55.23524856567383,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_279.jpg",
+      "ncc": -0.0005011532339267433,
+      "pce": 40.27494812011719,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_280.jpg",
+      "ncc": 0.014889945276081562,
+      "pce": 42.71815490722656,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_281.jpg",
+      "ncc": 0.010723935440182686,
+      "pce": 65.77542877197266,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_282.jpg",
+      "ncc": 0.014183198101818562,
+      "pce": 61.81989669799805,
+      "is_outlier": false,
+      "reason": "consistent"
+    },
+    {
+      "frame_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/raw/Me at the zoo/frame_283.jpg",
+      "ncc": 0.012746286578476429,
+      "pce": 78.00428009033203,
+      "is_outlier": false,
+      "reason": "consistent"
+    }
+  ],
+  "plot_path": "/home/arnavsaxena/dev/forensicspbl/output/run_zoo/spn/spn_timeline.png"
+}
